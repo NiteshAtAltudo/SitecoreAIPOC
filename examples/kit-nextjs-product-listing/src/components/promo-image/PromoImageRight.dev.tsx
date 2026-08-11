@@ -1,3 +1,4 @@
+"use client";
 import { Text, RichText } from '@sitecore-content-sdk/nextjs';
 import { ButtonBase as Button } from '@/components/button-component/ButtonComponent';
 import { Default as ImageWrapper } from '@/components/image/ImageWrapper.dev';
@@ -86,3 +87,4 @@ export const PromoImageRight: React.FC<PromoImageProps> = (props) => {
 
   return <NoDataFallback componentName="Promo Image: Left" />;
 };
+

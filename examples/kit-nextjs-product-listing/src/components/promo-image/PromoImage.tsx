@@ -1,3 +1,4 @@
+"use client";
 import { PromoImageProps } from './promo-image.props';
 import { PromoImageDefault } from './PromoImageDefault.dev';
 import { PromoImageLeft } from './PromoImageLeft.dev';
@@ -38,3 +39,4 @@ export const TitlePartialOverlay: React.FC<PromoImageProps> = (props) => {
   const isPageEditing = page.mode.isEditing;
   return <PromoTitlePartialOverlay {...props} isPageEditing={isPageEditing} />;
 };
+

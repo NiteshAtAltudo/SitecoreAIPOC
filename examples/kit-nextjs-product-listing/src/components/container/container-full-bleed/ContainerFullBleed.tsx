@@ -64,6 +64,7 @@ export const Default: React.FC<ContainerFullBleedProps> = (props) => {
           backgroundSize: 'cover',
         }),
       }}
+      suppressHydrationWarning
     >
       <Flex fullBleed={true} className="group-[.is-inset]:p-0">
         <FlexItem basis="full">

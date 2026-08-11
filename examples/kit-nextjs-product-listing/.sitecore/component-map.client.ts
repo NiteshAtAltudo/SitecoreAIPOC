@@ -54,6 +54,12 @@ import * as SearchItemLink from 'src/components/search-experience/search-compone
 import * as SearchItemImage from 'src/components/search-experience/search-components/SearchItem/SearchItemImage';
 import * as SearchItemCategory from 'src/components/search-experience/search-components/SearchItem/SearchItemCategory';
 import * as index from 'src/components/search-experience/search-components/SearchItem/index';
+import * as PromoImageTitlePartialOverlaydev from 'src/components/promo-image/PromoImageTitlePartialOverlay.dev';
+import * as PromoImageRightdev from 'src/components/promo-image/PromoImageRight.dev';
+import * as PromoImageMiddledev from 'src/components/promo-image/PromoImageMiddle.dev';
+import * as PromoImageLeftdev from 'src/components/promo-image/PromoImageLeft.dev';
+import * as PromoImageDefaultdev from 'src/components/promo-image/PromoImageDefault.dev';
+import * as PromoImage from 'src/components/promo-image/PromoImage';
 import * as PromoAnimatedImageRightdev from 'src/components/promo-animated/PromoAnimatedImageRight.dev';
 import * as PromoAnimatedDefaultdev from 'src/components/promo-animated/PromoAnimatedDefault.dev';
 import * as PromoAnimated from 'src/components/promo-animated/PromoAnimated';
@@ -175,6 +181,12 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['SearchItemImage', { ...SearchItemImage }],
   ['SearchItemCategory', { ...SearchItemCategory }],
   ['index', { ...index }],
+  ['PromoImageTitlePartialOverlay', { ...PromoImageTitlePartialOverlaydev }],
+  ['PromoImageRight', { ...PromoImageRightdev }],
+  ['PromoImageMiddle', { ...PromoImageMiddledev }],
+  ['PromoImageLeft', { ...PromoImageLeftdev }],
+  ['PromoImageDefault', { ...PromoImageDefaultdev }],
+  ['PromoImage', { ...PromoImage }],
   ['PromoAnimatedImageRight', { ...PromoAnimatedImageRightdev }],
   ['PromoAnimatedDefault', { ...PromoAnimatedDefaultdev }],
   ['PromoAnimated', { ...PromoAnimated }],

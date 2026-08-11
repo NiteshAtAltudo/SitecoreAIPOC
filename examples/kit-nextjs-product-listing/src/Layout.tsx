@@ -127,7 +127,7 @@ const Layout = ({ page, baseUrl: baseUrlProp }: LayoutProps): JSX.Element => {
                       page={page}
                       componentMap={componentMap}
                       name="headless-header"
-                      rendering={route}
+                      rendering={{ ...route, uid: (route as any).uid || 'headless-header' }}
                     />
                   )}
                 </nav>
@@ -139,7 +139,7 @@ const Layout = ({ page, baseUrl: baseUrlProp }: LayoutProps): JSX.Element => {
                       page={page}
                       componentMap={componentMap}
                       name="headless-main"
-                      rendering={route}
+                      rendering={{ ...route, uid: (route as any).uid || 'headless-main' }}
                     />
                   )}
                 </section>
@@ -151,7 +151,7 @@ const Layout = ({ page, baseUrl: baseUrlProp }: LayoutProps): JSX.Element => {
                       page={page}
                       componentMap={componentMap}
                       name="headless-footer"
-                      rendering={route}
+                      rendering={{ ...route, uid: (route as any).uid || 'headless-footer' }}
                     />
                   )}
                 </div>

@@ -15,8 +15,8 @@ type ImageWrapperProps = {
   [key: string]: any;
 };
 
-export const Default: React.FC<ImageWrapperProps> = (props) => {
-  const { image, wrapperClass } = props;
+export const Default: React.FC<ImageWrapperProps> = ({ wrapperClass, ...props }) => {
+  const { image } = props;
 
   if (image == null) {
     return null;
