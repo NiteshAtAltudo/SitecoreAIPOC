@@ -18,6 +18,8 @@ import {
 import { StructuredData } from '@/components/structured-data/StructuredData';
 import { getFullUrl, getBaseUrl } from '@/lib/utils';
 
+export const revalidate = 60000;
+
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 function findHeroImageSrc(page: any): string | undefined {
   const placeholders = page?.layout?.sitecore?.route?.placeholders;
@@ -114,12 +116,12 @@ export default async function Page({ params }: PageProps) {
   const isProductPage = path && path[0] === 'Products';
   const productSchema = isProductPage
     ? generateProductSchema(
-        pageTitle,
-        fields?.pageSummary?.value?.toString() || pageDescription,
-        fields?.thumbnailImage?.value?.src || fields?.ogImage?.value?.src,
-        fullUrl,
-        undefined, // Price not available on detail pages by default
-      )
+      pageTitle,
+      fields?.pageSummary?.value?.toString() || pageDescription,
+      fields?.thumbnailImage?.value?.src || fields?.ogImage?.value?.src,
+      fullUrl,
+      undefined, // Price not available on detail pages by default
+    )
     : null;
 
   return (
@@ -145,8 +147,8 @@ export const generateStaticParams = async () => {
     const defaultSite = scConfig.defaultSite;
     const allowedSites = defaultSite
       ? sites
-          .filter((site: SiteInfo) => site.name === defaultSite)
-          .map((site: SiteInfo) => site.name)
+        .filter((site: SiteInfo) => site.name === defaultSite)
+        .map((site: SiteInfo) => site.name)
       : sites.map((site: SiteInfo) => site.name);
     return await client.getAppRouterStaticParams(
       allowedSites,
@@ -234,13 +236,13 @@ export const generateMetadata = async ({ params }: PageProps) => {
       locale: locale || 'en',
       images: ogImageUrl
         ? [
-            {
-              url: ogImageUrl,
-              width: 1200,
-              height: 630,
-              alt: ogTitle,
-            },
-          ]
+          {
+            url: ogImageUrl,
+            width: 1200,
+            height: 630,
+            alt: ogTitle,
+          },
+        ]
         : undefined,
     },
     twitter: {
